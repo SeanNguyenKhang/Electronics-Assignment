@@ -25,8 +25,7 @@ This project integrates knowledge from:
 Main subsystems:
 
 - **Power Supply**
-  - 100–240VAC input
-  - HLK-5M05 AC-DC module
+  - 24VDC input
   - 5V rail
   - Local regulation for ESP32
 
@@ -34,25 +33,18 @@ Main subsystems:
   - ESP32-WROOM-32E
   - WiFi + Bluetooth connectivity
 
-- **Communication**
-  - LoRa module (Ra-02)
-
-- **Sensors**
-  - SHT3x temperature and humidity sensor interface
-
 - **User Interface**
-  - DWIN HMI display interface
   - Status LEDs
   - Boot / Reset buttons
 
-- **Control**
-  - Relay driver for AC load switching
+- **Measure**
+  - Sensor TA17
 
 # Applications
 
 This board can be used for:
 
-- Smart Home Controller
+- Control Voltage
 - Smart Switch
 - IoT Environmental Monitoring
 - Remote Device Control
