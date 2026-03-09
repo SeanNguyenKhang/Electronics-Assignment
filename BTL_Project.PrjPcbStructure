@@ -1,0 +1,6 @@
+Record=TopLevelDocument|FileName=SCH_LED_2COLOR.SchDoc|SheetNumber=1
+Record=NoMainPathDocument|SourceDocument=SCH_LED_2COLOR.SchDoc|FileName=SCH_REGULATOR_3.3V.SchDoc|SheetNumber=5
+Record=NoMainPathDocument|SourceDocument=SCH_LED_2COLOR.SchDoc|FileName=SCH_RS485.SchDoc|SheetNumber=6
+Record=NoMainPathDocument|SourceDocument=SCH_LED_2COLOR.SchDoc|FileName=SCH_SWITCHES.SchDoc|SheetNumber=2
+Record=NoMainPathDocument|SourceDocument=SCH_LED_2COLOR.SchDoc|FileName=SCHE_Currentsensorcircuit.SchDoc|SheetNumber=3
+Record=NoMainPathDocument|SourceDocument=SCH_LED_2COLOR.SchDoc|FileName=SCHE_ESP32-WROM-32part.SchDoc|SheetNumber=4
