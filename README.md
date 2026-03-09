@@ -1,6 +1,6 @@
 The system is built around the **ESP32-WROOM-32 microcontroller** and includes sensor interfaces, communication modules, and power regulation circuits. 
+
 ![Board](image.png)
-Design by Altium Design.
 
 # Project Objectives
 
